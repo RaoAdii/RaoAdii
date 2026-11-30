@@ -1,126 +1,151 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Aditya;Full+Stack+Developer;CSE+Undergrad+%40+SRM+University+AP;Curious+Mind%2C+Constantly+Learning" alt="Typing SVG" />
-</h1>
+<div align="center">
+
+# ADITYA
+### `@RaoAdii`
+
+**Software Development | Full-Stack Engineering | Cloud Computing**
+
+Building ideas into applications. Learning by experimenting. Improving through code.
+
+<a href="https://portfolio-virid-three-cd5avec3cm.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-8B7CF6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/aditya950/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:ceaser.adi00@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,100:6C63FF&height=3" width="100%" />
+
+</div>
+
+## 👨‍💻 About Me
+
+I'm a Computer Science and Engineering student passionate about software development, backend engineering, and cloud technologies.
+
+- 🎓 B.Tech CSE student
+- 💻 Interested in full-stack and backend development
+- ☁️ Exploring cloud computing and distributed systems
+- 🧠 Practicing problem-solving and software engineering fundamentals
+- 🚀 Building projects across web development, AI, and computer vision
+
+## 🛠️ Tech Stack
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aditya950" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/RaoAdii" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  &nbsp;
-  <a href="https://portfolio-virid-three-cd5avec3cm.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css,react,nodejs,express,flask,mongodb,mysql,postgres,git,github,linux,vscode&perline=9" />
 </p>
 
----
+**Core Concepts:** DSA · OOP · DBMS · REST APIs · Cloud Computing · Machine Learning · Computer Vision
 
-## Tech Stack
+## 🚀 Featured Projects
 
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Backend & Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+### [ModelCompass](https://github.com/RaoAdii/ModelCompass)
 
-### Database
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+**Document Summarization Platform**
 
-### DevOps & Cloud
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+- Transformer models: BART, Pegasus, T5
+- PDF and text processing with OCR support
+- ROUGE-based summary evaluation
+- React frontend and Flask backend
 
-### Tools & IDEs
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![WebStorm](https://img.shields.io/badge/WebStorm-000000?style=for-the-badge&logo=webstorm&logoColor=white)
+`Python` `Flask` `React` `NLP`
 
----
+</td>
+<td width="50%" valign="top">
 
-## Featured Projects
+### [LNF — Lost & Found Hub](https://github.com/RaoAdii/LNF)
 
-| Project | Description | Tech |
-|--------|-------------|------|
-| [EcoLearn](https://github.com/RaoAdii/EcoLearn) | Environmental education platform with quizzes, gamification, leaderboards & real-time climate data | Python, SQLite, Streamlit, Pandas |
-| [Treno](https://github.com/RaoAdii/Treno) | IRCTC-inspired full-stack train ticket booking app with a C++ REST API backend and Tailwind frontend | HTML, Tailwind CSS, C++, Docker |
-| [Skybit](https://github.com/RaoAdii/Skybit) | Real-time weather app with live data lookup and a clean responsive UI | JavaScript, CSS, HTML |
+**Full-Stack Web Application**
 
----
+- Lost and found listing management
+- Search and filtering functionality
+- JWT-based authentication
+- Real-time communication
 
-## Activity Graph
+`React` `Node.js` `MongoDB` `Socket.IO`
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RaoAdii&theme=react-dark&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="Activity Graph"/>
-</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
----
+### [ClientExplain AI](https://github.com/RaoAdii/ClientExplain-Ai)
 
-## GitHub Stats
+**Legal Process & Document Workspace**
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RaoAdii&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="Aditya's GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaoAdii&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
-</p>
+- Document upload and processing
+- Editable legal-process workflows
+- Structured project workspace
+- AI-assisted workflow exploration
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RaoAdii&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
+`Generative AI` `Document Processing`
 
----
+</td>
+<td width="50%" valign="top">
 
-## Connect With Me
+### [AlignAI](https://github.com/RaoAdii/AlignAI)
 
-<p align="center">
-  <a href="https://portfolio-virid-three-cd5avec3cm.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/aditya950" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="mailto:ceaser.adi00@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://www.youtube.com/@RaoAdii950" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://x.com/CeaserAdi0001" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/rao_adiii_/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-</p>
+**Computer Vision Posture Monitor**
 
----
+- Webcam and video posture analysis
+- Body landmark detection
+- Front and side posture assessment
+- Visual posture feedback
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=RaoAdii&style=for-the-badge&color=58A6FF" alt="Profile Views"/>
-</p>
+`Python` `OpenCV` `MediaPipe`
 
-<p align="center">
-  <i>"Writing Code & Buildi
+</td>
+</tr>
+</table>
+
+### Research
+
+**[Room Occupancy Detection](https://github.com/RaoAdii/ML-Research-Paper)** — Exploring sensor-based occupancy prediction using UCI datasets, time-aware evaluation, and machine learning approaches.
+
+## 🏆 Experience & Achievements
+
+- **Summer Internship — Natural Language Text Summarization:** Worked on document processing, text chunking, transformer models, evaluation, UI, and documentation. Developed [ModelCompass](https://github.com/RaoAdii/ModelCompass).
+- **Visionary Award — ImmersiveX Ideathon:** MindFlow XR, a neuroadaptive VR classroom concept.
+- **1st Runner-Up — INFINITUS '26:** 404: Treasure Hunt Not Found.
+- **Top 5 — Designathon, Manipal University Jaipur.**
+- **Smart India Hackathon 2026:** Team AeroAether — AI-powered autonomous search and rescue drone concept (SIH26177).
+- **Social Media Head — FOSS SRM AP.**
+
+**Virtual Experience Programs**
+- J.P. Morgan — Software Engineering (Java, Spring Boot, Kafka, REST APIs).
+- Deloitte — Data Analytics (Tableau, Excel).
+
+## 📈 GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=RaoAdii&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaoAdii&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=RaoAdii&theme=tokyonight&hide_border=true" />
+
+</div>
+
+## 🎯 Currently Exploring
+
+`Cloud Computing` · `Microservices` · `System Design` · `Backend Engineering` · `Distributed Systems` · `LLM Applications`
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/RaoAdii">GitHub</a> •
+<a href="https://www.linkedin.com/in/aditya950/">LinkedIn</a> •
+<a href="https://leetcode.com/u/aditya_srm950/">LeetCode</a> •
+<a href="https://portfolio-virid-three-cd5avec3cm.vercel.app/">Portfolio</a>
+
+<a href="https://www.youtube.com/@RaoAdii950">YouTube — Rao Adi Vlogs</a> •
+<a href="https://www.instagram.com/rao_adiii_/">Instagram</a>
+
+**Email:** ceaser.adi00@gmail.com
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,100:141E30&height=3" width="100%" />
+
+*Keep building. Keep learning. Keep moving forward.*
+
+</div>
