@@ -15,15 +15,15 @@ Building ideas into applications. Learning by experimenting. Improving through c
 
 </div>
 
-## 👨‍💻 About Me
+## About Me
 
 I'm a Computer Science and Engineering student passionate about software development, backend engineering, and cloud technologies.
 
-- 🎓 B.Tech CSE student
-- 💻 Interested in full-stack and backend development
-- ☁️ Exploring cloud computing and distributed systems
-- 🧠 Practicing problem-solving and software engineering fundamentals
-- 🚀 Building projects across web development, AI, and computer vision
+- B.Tech CSE student
+- Interested in full-stack and backend development
+- Exploring cloud computing and distributed systems
+- Practicing problem-solving and software engineering fundamentals
+- Building projects across web development, AI, and computer vision
 
 ## 🛠️ Tech Stack
 
@@ -33,7 +33,7 @@ I'm a Computer Science and Engineering student passionate about software develop
 
 **Core Concepts:** DSA · OOP · DBMS · REST APIs · Cloud Computing · Machine Learning · Computer Vision
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
