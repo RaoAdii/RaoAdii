@@ -25,7 +25,7 @@ I'm a Computer Science and Engineering student passionate about software develop
 - Practicing problem-solving and software engineering fundamentals
 - Building projects across web development, AI, and computer vision
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css,react,nodejs,express,flask,mongodb,mysql,postgres,git,github,linux,vscode&perline=9" />
@@ -102,7 +102,7 @@ I'm a Computer Science and Engineering student passionate about software develop
 
 **[Room Occupancy Detection](https://github.com/RaoAdii/ML-Research-Paper)** — Exploring sensor-based occupancy prediction using UCI datasets, time-aware evaluation, and machine learning approaches.
 
-## 🏆 Experience & Achievements
+## Experience & Achievements
 
 - **Summer Internship — Natural Language Text Summarization:** Worked on document processing, text chunking, transformer models, evaluation, UI, and documentation. Developed [ModelCompass](https://github.com/RaoAdii/ModelCompass).
 - **Visionary Award — ImmersiveX Ideathon:** MindFlow XR, a neuroadaptive VR classroom concept.
@@ -126,11 +126,11 @@ I'm a Computer Science and Engineering student passionate about software develop
 
 </div>
 
-## 🎯 Currently Exploring
+## Currently Exploring
 
 `Cloud Computing` · `Microservices` · `System Design` · `Backend Engineering` · `Distributed Systems` · `LLM Applications`
 
-## 🤝 Connect With Me
+## Connect With Me
 
 <div align="center">
 
